@@ -1,0 +1,108 @@
+body{
+  margin:0;
+  font-family:Arial;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  background:#0f172a;
+}
+
+/* Background animation */
+.bg{
+  position:absolute;
+  width:200%;
+  height:200%;
+  background:linear-gradient(45deg,#00c6ff,#0072ff,#ff4b1f,#ff9068);
+  animation:move 10s infinite linear;
+  filter:blur(80px);
+  opacity:0.5;
+}
+
+@keyframes move{
+  0%{transform:translate(0,0);}
+  50%{transform:translate(-200px,100px);}
+  100%{transform:translate(0,0);}
+}
+
+.container{
+  z-index:1;
+}
+
+.card{
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(15px);
+  padding:40px;
+  border-radius:20px;
+  width:320px;
+  text-align:center;
+  box-shadow:0 0 30px rgba(0,0,0,0.3);
+  animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%{transform:translateY(0px);}
+  50%{transform:translateY(-10px);}
+  100%{transform:translateY(0px);}
+}
+
+h1{
+  color:white;
+}
+
+p{
+  color:#ccc;
+}
+
+.input-box{
+  display:flex;
+  align-items:center;
+  background:rgba(255,255,255,0.15);
+  margin:15px 0;
+  padding:10px;
+  border-radius:10px;
+}
+
+.input-box i{
+  color:white;
+  margin-right:10px;
+}
+
+input{
+  border:none;
+  outline:none;
+  background:transparent;
+  color:white;
+  width:100%;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+button:first-of-type{
+  background:#00c6ff;
+  color:white;
+}
+
+.secondary{
+  background:#ff4b1f;
+  color:white;
+}
+
+#msg{
+  color:yellow;
+  margin:10px 0;
+}

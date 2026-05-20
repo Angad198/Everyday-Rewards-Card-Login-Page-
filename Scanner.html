@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Scanner</title>
+
+  <script src="https://unpkg.com/html5-qrcode"></script>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #111;
+      color: white;
+    }
+
+    #reader {
+      width: 300px;
+      margin: auto;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>QR Scanner 📷</h1>
+
+<div id="reader"></div>
+
+<p id="result"></p>
+
+<script>
+function onScanSuccess(decodedText) {
+  document.getElementById("result").innerText =
+    "Scanned: " + decodedText;
+}
+
+let scanner = new Html5QrcodeScanner("reader", {
+  fps: 10,
+  qrbox: 250
+});
+
+scanner.render(onScanSuccess);
+</script>
+
+</body>
+</html>

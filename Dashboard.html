@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<h1>Welcome 🎉</h1>
+
+<div class="card">
+  <h2>Daily Reward</h2>
+  <button onclick="getReward()">Claim Reward</button>
+  <p id="reward"></p>
+</div>
+
+
+  <div class="card">
+  <h2>Scanner 📷</h2>
+  <button onclick="openScanner()">Open Scanner</button>
+</div>
+
+<script>
+function getReward() {
+  document.getElementById("reward").innerText =
+    "You got 10 points today 🎁";
+}
+
+function scan() {
+  document.getElementById("scanResult").innerText =
+    "QR Scanned Successfully ✔ (fake scanner for now)";
+}
+</script>
+<script>
+function getReward() {
+  document.getElementById("reward").innerText =
+    "You got 10 points today 🎁";
+}
+
+function openScanner() {
+  window.location.href = "Scanner.html";
+}
+</script>
+
+</body>
+</html>
